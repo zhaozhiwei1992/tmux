@@ -1,5 +1,5 @@
 session_name: secure-pi
-start_directory: "#{pwd}"
+start_directory: "$PWD"   # tmux 没有 #{pwd} 这个 format 变量，展开为空 -> 落到 $HOME
 shell_command_before:
   - "" # 占位，确保各 pane 独立命令
 windows:

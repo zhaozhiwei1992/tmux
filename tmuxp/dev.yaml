@@ -1,5 +1,5 @@
 session_name: dev
-start_directory: "#{project_root}"
+start_directory: "$PWD"   # tmuxp 会用 os.path.expandvars 展开，= 执行 tmuxp 时所在目录
 shell_command_before:
   - ''  # 占位，确保各 pane 独立命令
 windows:
